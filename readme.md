@@ -32,7 +32,7 @@ If you are configuring your own print, I recommend printing the top case parts w
 3. Place the keysnaps around the edges of the PCB. I used 6 per half, and placed them so that the board assembly is as evenly supported as possible.
 | Left keysnap placement | Right keysnap placement |
 | --- | --- |
-| ![keysnap placement left]() | ![keysnap placement right]() |
+| ![keysnap placement left](https://github.com/demraldes/Reviung-34-Split-Case/blob/main/Images/IMG_9405.jpg?raw=true) | ![keysnap placement right](https://github.com/demraldes/Reviung-34-Split-Case/blob/main/Images/IMG_9406.jpg?raw=true) |
 
 4. Push the board assembly with keysnaps installed into the bottom case for each half. This is similar to assembling an board that uses gummy o-ring mount, and shouldn't require much force.
 
@@ -44,8 +44,8 @@ If you are configuring your own print, I recommend printing the top case parts w
 
 ## Images
 
-![case image]()
-![case image]()
+![case image](https://github.com/demraldes/Reviung-34-Split-Case/blob/main/Images/IMG_9401.jpg?raw=true)
+![case image](https://github.com/demraldes/Reviung-34-Split-Case/blob/main/Images/IMG_9403.jpg?raw=true)
 
 ## Credits
 
