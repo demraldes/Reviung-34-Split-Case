@@ -1,6 +1,6 @@
 # Sneed's Reviung 34 Split Case
 
-This is a retro-styled 3D-printed case for the Reviung 34 Split, inspired by vintage Cherry and IBM keyboards. It assembles using magnets and Geon x Nuxros Keysnap.
+This is a retro-styled 3D-printed case for the Reviung 34 Split, inspired by vintage Cherry and IBM keyboards. It assembles using magnets and [Geon x Nuxros Keysnap](https://geon.works/products/geon-key-snap).
 
 The top case has relief cuts for the RJ45 ports and cables, however I designed this around very slim, low-profile [Monoprice Micro SlimRun](https://www.monoprice.com/product?p_id=34267) series cables and recommend either buying those or verifying that your cables will fit, especially if they have strain reliefs.
 
@@ -19,7 +19,7 @@ If you are configuring your own print, I recommend printing the top case parts w
 | --- | --- | --- | --- |
 | Geon Keysnaps | Silicone or FKM | 12 | *I used 50A, which is the softest, so anything harder should also work* |
 | Magnets | 5mm diameter, 3mm tall | 16 | *To secure the top and bottom parts on each half* |
-| Feet/bumpons | 8 mm diameter, 3mm tall | 4 | *Self-adhesive cabinet/furniture bumper pads. The holes for these are 2.5mm deep, so you'll want something 3mm height or taller.* |
+| Feet/bumpons | 8 mm (or 0.3in) diameter, 4mm tall | 4 | *Self-adhesive cabinet/furniture bumper pads. The holes for these are 2.5mm deep, so you'll want something 3mm height or taller.* |
 
 ### Assembly
 
