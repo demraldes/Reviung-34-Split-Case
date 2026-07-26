@@ -2,7 +2,7 @@
 
 This is a retro-styled 3D-printed case for the Reviung 34 Split, inspired by vintage Cherry and IBM keyboards. It assembles using magnets and Geon x Nuxros Keysnap.
 
-The top case has relief cuts for the RJ45 ports and cables, however I designed this around very slim, low-profile Monoprice Micro SlimRun series cables and recommend either buying those or verifying that your cables will fit, especially if they have strain reliefs.
+The top case has relief cuts for the RJ45 ports and cables, however I designed this around very slim, low-profile [Monoprice Micro SlimRun](https://www.monoprice.com/product?p_id=34267) series cables and recommend either buying those or verifying that your cables will fit, especially if they have strain reliefs.
 
 The top and bottom case parts attach magnetically. It's not easy to route or detach the USB and RJ45 cables with the case fully assembled, so the magnets make it easy to pop the top off and unplug or plug in cables.
 
